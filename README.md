@@ -1,5 +1,12 @@
-## Hi there 👋
+## Hi, I'm David 👋
 
+I market things, and usually build them too.
+
+Here are some fun facts about me:
+- I have 5+ years experience in SaaS marketing 🚀
+- I've used just about every marketing tool out there. Now learning Github 🛠️
+- I'm the co-author a substack newsletter called Boys Book Club 📚
+  
 <!--
 **DavidVero/DavidVero** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
