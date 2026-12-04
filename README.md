@@ -5,7 +5,7 @@ I market things, and usually build them too.
 Here are some fun facts about me:
 - I have 5+ years of experience in SaaS marketing 🚀
 - I've used just about every marketing tool out there. Now learning GitHub 🛠️
-- In my spare time I write book reviews for a Substack newsletter called Boys Book Club 📚
+- In my spare time I write book reviews for a Substack newsletter called [Boys Book Club](https://boysbookclub.substack.com/) 📚
   
 <!--
 **DavidVero/DavidVero** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
